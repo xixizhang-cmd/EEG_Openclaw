@@ -1,0 +1,5 @@
+enabled: True
+learning_strategy: adaptive
+improvement_cycle: daily
+monitoring_enabled: True
+last_improvement: 2026-03-19T14:54:53.723290

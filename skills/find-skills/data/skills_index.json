@@ -1,0 +1,94 @@
+{
+  "skills": [
+    {
+      "name": "edf-reader",
+      "path": "edf-reader",
+      "description": "EDF (European Data Format) 文件读取和分析技能，专门用于处理脑电数据文件。",
+      "category": "其他",
+      "tags": [],
+      "version": "1.0.0",
+      "dependencies": [],
+      "created_at": "2026-03-19T14:18:59.681176",
+      "updated_at": "2026-03-19T14:18:59.681176",
+      "size": "24.2 KB",
+      "scripts": [
+        "edf_to_csv.py",
+        "edf_reader.py",
+        "edf_analyzer.py",
+        "analyze_edf.py",
+        "edf_reader_safe.py"
+      ]
+    },
+    {
+      "name": "baidu-search",
+      "path": "baidu-search",
+      "description": "使用百度AI进行智能搜索和知识查询。当用户需要：(1) 搜索中文网页内容，(2) 查询专业知识，(3) 获取中文语境下的信息，(4) 实时网络搜索时触发。支持脑电、医学、科技等各类专业领域知识搜索。",
+      "category": "其他",
+      "tags": [],
+      "version": "1.0.0",
+      "dependencies": [],
+      "created_at": "2026-03-18T21:15:21.241851",
+      "updated_at": "2026-03-18T21:15:21.241851",
+      "size": "14.2 KB",
+      "scripts": [
+        "baidu_qianfan.py",
+        "baidu_web_search.py"
+      ]
+    },
+    {
+      "name": "find-skills",
+      "path": "find-skills",
+      "description": "技能发现和搜索工具，帮助用户快速查找和发现可用的技能。",
+      "category": "其他",
+      "tags": [],
+      "version": "1.0.0",
+      "dependencies": [],
+      "created_at": "2026-03-19T14:58:04.952858",
+      "updated_at": "2026-03-19T14:58:04.952858",
+      "size": "50.1 KB",
+      "scripts": [
+        "find_skills.py"
+      ]
+    },
+    {
+      "name": "self-improving-agent",
+      "path": "self-improving-agent",
+      "description": "自我改进代理技能，能够持续学习和优化自身能力，主动发现并解决性能问题。",
+      "category": "其他",
+      "tags": [],
+      "version": "1.0.0",
+      "dependencies": [],
+      "created_at": "2026-03-19T14:54:53.723279",
+      "updated_at": "2026-03-19T14:54:53.723279",
+      "size": "15.3 KB",
+      "scripts": [
+        "improvement_suggestions.py",
+        "enable_self_improvement.py"
+      ]
+    },
+    {
+      "name": "ai-data-analysis",
+      "path": "ai-data-analysis",
+      "description": null,
+      "category": "其他",
+      "tags": [],
+      "version": "1.0.0",
+      "dependencies": [],
+      "created_at": "2026-03-19T14:20:33.913852",
+      "updated_at": "2026-03-19T14:15:06.324143",
+      "size": "4.7 KB",
+      "scripts": []
+    }
+  ],
+  "categories": {
+    "其他": [
+      "edf-reader",
+      "baidu-search",
+      "find-skills",
+      "self-improving-agent",
+      "ai-data-analysis"
+    ]
+  },
+  "tags": {},
+  "last_updated": "2026-03-19T15:01:06.230278"
+}
